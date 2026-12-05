@@ -6,19 +6,18 @@ I design products end to end and ship them with AI coding tools (Claude Code). C
 
 ## What I've built
 
-**Seirea** · Sep 2026 to present · private repo
-The waitlist site, a member app for iOS, Android and web (group chat, a weekly plan that runs itself, Stripe payments, rotating-QR check-ins) and a founder console for matching, payments and safety reports. Shipped solo in October 2026.
+**Seirea** · Sep 2026 to present · private repo\
+The waitlist site, a member app for iOS, Android and web (group chat, a weekly plan that runs itself, Stripe payments, rotating-QR check-ins) and a founder console for matching, payments and safety reports. Shipped solo in October 2026.\
 `Expo / React Native` `Next.js` `Supabase Postgres with row-level security` `Stripe` `Vercel`
 
-**Neuralyt** · Apr to Sep 2026 · private repo · [neuralyt.app](https://neuralyt.app)
-AI bank-statement analysis with no signup or bank login, plus a paid tier for bookkeepers. Statement parsing in five formats, Stripe billing, Plaid, and row-level security that keeps each bookkeeping firm's client data separate. Built solo in five months; paused.
+**Neuralyt** · Apr to Sep 2026 · private repo · [neuralyt.app](https://neuralyt.app)\
+AI bank-statement analysis with no signup or bank login, plus a paid tier for bookkeepers. Statement parsing in five formats, Stripe billing, Plaid, and row-level security that keeps each bookkeeping firm's client data separate. Built solo in five months; paused.\
 `Next.js` `React` `TypeScript` `Postgres` `Stripe` `Plaid`
 
-**UniNest** · private repo
+**UniNest** · private repo\
 An app to help students rent their first apartment at a fair price, keep every lease document and payment in one place, split rent and message the landlord. Sidelined.
 
-**Coursework** · public repos below
-Computer science projects from SNHU.
+**Coursework** · public repos below: computer science projects from SNHU.
 
 ## Get in touch
 
